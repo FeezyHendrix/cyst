@@ -16,9 +16,9 @@
     "ARCHITECTURE.md"
   ],
   "scripts": {
-    "start": "node init && bun run src/index.ts",
-    "dev": "node init && bun --watch src/index.ts",
-    "build": "node init && bun build src/index.ts --outdir dist --target bun --minify",
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun --minify",
     "prepublishOnly": "bun run build",
     "test": "echo \"Tests not implemented yet\" && exit 1"
   },
